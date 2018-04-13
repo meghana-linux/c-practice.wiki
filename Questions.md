@@ -5,4 +5,7 @@
 
 3. P1 (100MB), P2(3GB) does both P1 and P2 get the same of memory space allocated?
 
+4.What do u mean when someone says “ is the system 64/32 bit machine” => does it imply to 64/32bit operating system or does it refer to computer bus width?
+
+5.How to run 64bit application on a 32bit machine?
 
