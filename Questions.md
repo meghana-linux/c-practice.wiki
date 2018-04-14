@@ -9,7 +9,8 @@
 
 5. How to run 64bit application on a 32bit machine?
 
-6.
+## Coding Questions
+1. Malloc related question
 #include <stdio.h>
 int main()
 {
@@ -20,5 +21,4 @@ int *ptr;
   return 0;
 }
 after sometime, malloc fails ==> does tht mean the heap allocated to this specific process has been exhausted? y cant ptr retrun address from physical memory? who decides what shld be the memory allocated to each individual process
-
  
