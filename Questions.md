@@ -9,7 +9,9 @@
 
 5. How to run 64bit application on a 32bit machine?
 
-6. Interrupt being handles from kernel space ==> user space.
+6. Interrupt being handled from kernel space ==> user space.
+               Can we control the interrupts on basis of CPU core....whats present at cat /proc/interrupts/cpu0 etc..
+
 
 7. 
 ## Coding Questions
