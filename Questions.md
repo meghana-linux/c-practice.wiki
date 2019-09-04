@@ -15,7 +15,7 @@
 
 7. 
 ## Coding Questions
-1. Malloc related question   
+(1.) Malloc related question   
 #include <stdio.h>   
 int main() {   
 int *ptr;   
@@ -26,13 +26,28 @@ int *ptr;
 }   
 after sometime, malloc fails ==> does tht mean the heap allocated to this specific process has been exhausted? y cant ptr retrun address from physical memory? who decides what shld be the memory allocated to each individual process
  
+(2) C program to find the num of CPU cores 
+int main()
+{
+unsigned int eax=11,ebx=0,ecx=1,edx=0;
+
+asm volatile("cpuid"
+        : "=a" (eax),
+          "=b" (ebx),
+          "=c" (ecx),
+          "=d" (edx)
+        : "0" (eax), "2" (ecx)
+        : );
+
+printf("Cores: %d\nThreads: %d\nActual thread: %d\n",eax,ebx,edx);
+}
 
 
 PROTOCOL QUESTION :+1: 
 (1) How to decide for a given design, to choose SPI or I2C
             NOTE : I2C power consumption si more ==> Bcoz over I2C no of bits transmitted will be more , as we have to send 7bit I2C slave address....also I2C can run longer distances when compared with SPI, I2C count of slaves are limited by BUS capacitance., I2C supports multi master mode whereas SPI doesn't, SPI uses more no of IO's when comapred with I2C-SDA & SCL,  
 
-(2) 
+(2) how to select multiple slaves at the same time in SPI
 
 
 LINUX KERNEL :
@@ -40,3 +55,12 @@ LINUX KERNEL :
                https://en.wikibooks.org/wiki/Linux_Applications_Debugging_Techniques/Deadlocks
                https://stackoverflow.com/questions/20892822/how-to-use-lockdep-feature-in-linux-kernel-for-deadlock-detection
                https://www.researchgate.net/publication/221033382_Static_Deadlock_Detection_in_the_Linux_Kernel/link/560dfe7908aeed9d13755a92/download
+
+(2) init_completion
+
+(3) Zero-Copy in Linux with sendfile() and splice() 
+
+(4) CPU_ZERO()  ; https://www.gnu.org/software/libc/manual/html_node/CPU-Affinity.html
+
+(5) Linux AXI DMA access from user space
+             https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842418/Linux+DMA+From+User+Space
