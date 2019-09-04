@@ -33,3 +33,10 @@ PROTOCOL QUESTION :+1:
             NOTE : I2C power consumption si more ==> Bcoz over I2C no of bits transmitted will be more , as we have to send 7bit I2C slave address....also I2C can run longer distances when compared with SPI, I2C count of slaves are limited by BUS capacitance., I2C supports multi master mode whereas SPI doesn't, SPI uses more no of IO's when comapred with I2C-SDA & SCL,  
 
 (2) 
+
+
+LINUX KERNEL :
+(1) how to detect deadlock in linux kernel.
+               https://en.wikibooks.org/wiki/Linux_Applications_Debugging_Techniques/Deadlocks
+               https://stackoverflow.com/questions/20892822/how-to-use-lockdep-feature-in-linux-kernel-for-deadlock-detection
+               https://www.researchgate.net/publication/221033382_Static_Deadlock_Detection_in_the_Linux_Kernel/link/560dfe7908aeed9d13755a92/download
