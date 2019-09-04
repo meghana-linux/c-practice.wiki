@@ -9,6 +9,9 @@
 
 5. How to run 64bit application on a 32bit machine?
 
+6. Interrupt being handles from kernel space ==> user space.
+
+7. 
 ## Coding Questions
 1. Malloc related question   
 #include <stdio.h>   
@@ -21,3 +24,10 @@ int *ptr;
 }   
 after sometime, malloc fails ==> does tht mean the heap allocated to this specific process has been exhausted? y cant ptr retrun address from physical memory? who decides what shld be the memory allocated to each individual process
  
+
+
+PROTOCOL QUESTION :+1: 
+(1) How to decide for a given design, to choose SPI or I2C
+            NOTE : I2C power consumption si more ==> Bcoz over I2C no of bits transmitted will be more , as we have to send 7bit I2C slave address....also I2C can run longer distances when compared with SPI, I2C count of slaves are limited by BUS capacitance., I2C supports multi master mode whereas SPI doesn't, SPI uses more no of IO's when comapred with I2C-SDA & SCL,  
+
+(2) 
