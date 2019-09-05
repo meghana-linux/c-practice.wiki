@@ -64,3 +64,13 @@ LINUX KERNEL :
 
 (5) Linux AXI DMA access from user space
              https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/18842418/Linux+DMA+From+User+Space
+
+
+BOARDBRING UP :
+(1) Difference between bootloader and u-boot
+                What are configured in uboot and where? like eth,serial console,power tree,clock tree, etc..
+
+(2) Howto debug if BOOTROM code doesnt get executed?
+
+(3)How to debug whether the correct boot partition is being chosen by BOOTROM code or no?
+
