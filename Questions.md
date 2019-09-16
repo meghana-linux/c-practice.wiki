@@ -63,7 +63,8 @@ DESCRIPTION
 
 ********************************************************************************************************
 
-
+8.
+If threads are spawning processes then how are the file descriptors handle, inc ase after spawning exec is invoked then what ahppens?
 
 
 ## Coding Questions
