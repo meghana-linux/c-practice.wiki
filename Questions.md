@@ -13,7 +13,14 @@
                Can we control the interrupts on basis of CPU core....whats present at cat /proc/interrupts/cpu0 etc..
 
 
-7. 
+7. what happens to an open file descriptor when exec is used
+On UNIX-based systems, child processes are typically spawned using a form of fork() and exec(), and the child process always inherits from its parent any file descriptors that do not have the close-on-exec flag set. 
+https://wiki.sei.cmu.edu/confluence/display/c/FIO22-C.+Close+files+before+spawning+processes
+
+
+
+
+
 ## Coding Questions
 (1.) Malloc related question   
 #include <stdio.h>   
