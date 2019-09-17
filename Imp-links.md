@@ -1,0 +1,1 @@
+https://emertxe.com/blog/2017/10/linux-internals-interview-questions-multitasking-memory-management-ipc-mechanisms.html
