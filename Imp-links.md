@@ -4,3 +4,6 @@ https://www.ibm.com/developerworks/library/l-kernel-shared-memory/index.html
 
 Red black tree
 completely fair scheduler
+
+
+https://www.geeksforgeeks.org/ipc-shared-memory/
