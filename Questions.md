@@ -100,6 +100,18 @@ printf("Cores: %d\nThreads: %d\nActual thread: %d\n",eax,ebx,edx);
 }
 
 
+
+
+The problem with pipes, fifo and message queue – is that for two process to exchange information. The information has to go through the kernel.
+
+    Server reads from the input file.
+    The server writes this data in a message using either a pipe, fifo or message queue.
+    The client reads the data from the IPC channel,again requiring the data to be copied from kernel’s IPC buffer to the client’s buffer.
+    Finally the data is copied from the client’s buffer.
+
+
+**********************************************************************************************************************
+
 PROTOCOL QUESTION : 
 (1) How to decide for a given design, to choose SPI or I2C
             NOTE : I2C power consumption si more ==> Bcoz over I2C no of bits transmitted will be more , as we have to send 7bit I2C slave address....also I2C can run longer distances when compared with SPI, I2C count of slaves are limited by BUS capacitance., I2C supports multi master mode whereas SPI doesn't, SPI uses more no of IO's when comapred with I2C-SDA & SCL,  
