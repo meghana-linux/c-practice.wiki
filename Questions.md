@@ -69,10 +69,16 @@ Reference : https://www.geeksforgeeks.org/ipc-shared-memory/
 
 A total of four copies of data are required (2 read and 2 write). So, shared memory provides a way by letting two or more processes share a memory segment. With Shared Memory the data is only copied twice – from input file into shared memory and from shared memory to the output file.
 
+
+IMP NOTE ABOUT shmaddr argument in shmat FUNCTION :
+https://stackoverflow.com/questions/29580251/understand-shmat-and-attachment-to-the-process-memory
+Better to give it as  so that kernel picks up the available memory form the caller's process address space(makes usre it is page aligned) else if user wants to give an address he has to give it from HEAP, page aligned
+
+
 ********************************************************************************************************
 
 8.
-If threads are spawning processes then how are the file descriptors handle, inc ase after spawning exec is invoked then what ahppens?
+If threads are spawning processes then how are the file descriptors handle, inc ase after spawning exec is invoked then what happens?
 
 
 ## Coding Questions
