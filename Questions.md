@@ -62,8 +62,12 @@ DESCRIPTION
        F_SETFD (int)
               Set the file descriptor flags to the value specified by arg.
 
+
+Reference : https://www.geeksforgeeks.org/ipc-shared-memory/
        In multithreaded programs, using fcntl() F_SETFD to set the close-on-exec flag at the same time as another thread performs a fork(2) plus execve(2) is vulnerable to a race condition that  may
-       unintentionally leak the file descriptor to the program executed in the child process.  See the discussion of the O_CLOEXEC flag in open(2) for details and a remedy to the problem.
+       unintentionally leak the file descriptor to the program executed in the child process.  See the discussion of the O_CLOEXEC flag in open(2) for details and a remedy to the problem. 
+
+A total of four copies of data are required (2 read and 2 write). So, shared memory provides a way by letting two or more processes share a memory segment. With Shared Memory the data is only copied twice – from input file into shared memory and from shared memory to the output file.
 
 ********************************************************************************************************
 
