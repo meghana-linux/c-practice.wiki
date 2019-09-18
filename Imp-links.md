@@ -1,1 +1,6 @@
 https://emertxe.com/blog/2017/10/linux-internals-interview-questions-multitasking-memory-management-ipc-mechanisms.html
+
+https://www.ibm.com/developerworks/library/l-kernel-shared-memory/index.html
+
+Red black tree
+completely fair scheduler
