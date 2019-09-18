@@ -8,3 +8,7 @@ completely fair scheduler
 
 https://www.geeksforgeeks.org/ipc-shared-memory/
 https://stackoverflow.com/questions/29580251/understand-shmat-and-attachment-to-the-process-memory
+
+
+
+https://wiki.sei.cmu.edu/confluence/display/c/FIO22-C.+Close+files+before+spawning+processes
